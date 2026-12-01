@@ -2,148 +2,164 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>KampLink | Campus Connections</title>
-
-    * KampLink Registration Form */
-
-.welcome form {
-    max-width: 420px;
-    margin: 25px auto;
-    display: flex;
-    flex-direction: column;
-    gap: 15px;
-}
-
-.welcome input {
-    padding: 14px;
-    border: 1px solid #ddd;
-    border-radius: 8px;
-    font-size: 16px;
-    outline: none;
-}
-
-.welcome input:focus {
-    border-color: #168bd2;
-}
-
-.welcome form button {
-    padding: 14px;
-    background: #168bd2;
-    color: white;
-    border: none;
-    border-radius: 8px;
-    font-size: 16px;
-    cursor: pointer;
-}
-
-.welcome form button:hover {
-    background: #0871b5;
-}
-    <style>
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-            background: #f0f4f8;
-            color: #172554;
-        }
-
-        header {
-            background: #14213d;
-            color: white;
-            padding: 22px;
-            text-align: center;
-        }
-
-        header h1 {
-            margin: 0;
-            font-size: 32px;
-        }
-
-        header p {
-            color: #bae6fd;
-        }
-
-        main {
-            max-width: 750px;
-            margin: 50px auto;
-            padding: 25px;
-            text-align: center;
-        }
-
-        .welcome {
-            background: white;
-            padding: 40px 20px;
-            border-radius: 15px;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
-        }
-
-        button {
-            background: #2563eb;
-            color: white;
-            border: none;
-            padding: 14px 28px;
-            border-radius: 8px;
-            cursor: pointer;
-            font-size: 16px;
-        }
-
-        button:hover {
-            background: #1d4ed8;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Camplink | Student Community</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f4f6fb;color:#17213b}
+header{background:#142b55;color:white;padding:20px 6%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.logo{font-size:25px;font-weight:bold;color:#64d8c5}
+header span{color:white;font-size:13px}
+nav{background:white;padding:15px 6%;display:flex;gap:22px;flex-wrap:wrap;border-bottom:1px solid #ddd}
+nav a{color:#142b55;text-decoration:none;font-weight:bold;cursor:pointer}
+.container{max-width:1050px;margin:30px auto;padding:0 18px}
+.hero{background:linear-gradient(120deg,#142b55,#2466a5);color:white;padding:45px 30px;border-radius:15px;margin-bottom:25px}
+.hero h1{font-size:34px;margin:0 0 12px}
+.hero p{line-height:1.6}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.card{background:white;padding:24px;border-radius:13px;box-shadow:0 3px 15px #0000000b;margin-bottom:20px}
+h2{color:#142b55;margin-top:0}
+input,select,textarea{width:100%;padding:13px;margin:8px 0 13px;border:1px solid #ccd3df;border-radius:7px;font-size:15px}
+button{background:#087e79;color:white;border:0;padding:13px 20px;border-radius:7px;font-weight:bold;cursor:pointer}
+button:hover{background:#065e5a}
+.post{border-bottom:1px solid #eee;padding:15px 0;line-height:1.6}
+.post strong{color:#142b55}
+.muted{color:#78849a;font-size:13px}
+footer{text-align:center;padding:30px;color:#78849a}
+.hidden{display:none}
+@media(max-width:650px){.grid{grid-template-columns:1fr}.hero h1{font-size:27px}header{gap:10px}}
+</style>
 </head>
-
 <body>
 
-    <header>
-    
-    <h1>KampLink</h1>
-    <p>Your campus. Your people. Your network.</p>
+<header>
+<div class="logo">Camplink.</div>
+<span>Connect. Share. Belong.</span>
 </header>
 
-    <main>
-        <section class="welcome">
-            <h2>Connect beyond the classroom.</h2>
+<nav>
+<a href="#home">Home</a>
+<a href="#community">Community</a>
+<a href="#register">Join Camplink</a>
+<a href="#about">About</a>
+</nav>
 
-            <p>
-                Meet students, share ideas and discover
-                what's happening on campus.
-            </p>
+<main class="container">
 
-            <button>Join KampLink</button>
-        </section>
-
-
-<section class="welcome">
-    <h2>Join the KampLink Community</h2>
-    <p>Create your student account and connect with others.</p>
-
-    <form>
-        <input type="text" placeholder="Full Name" required>
-        <input type="text" placeholder="University" required>
-        <input type="text" placeholder="Course" required>
-        <input type="email" placeholder="Email Address" required>
-        <input type="password" placeholder="Create Password" required>
-
-        <button type="submit">Create Account</button>
-    </form>
+<section class="hero" id="home">
+<h1>Your Campus. Your People. Your Community.</h1>
+<p>Camplink is a platform where university and college students connect, share ideas, make friends and discover opportunities.</p>
+<a href="#register"><button>Join the Community</button></a>
 </section>
 
-/
+<div class="grid">
 
-    </main>
+<section class="card" id="register">
+<h2>Join Camplink</h2>
+<p class="muted">Create your student profile.</p>
 
+<form id="joinForm">
+<label>Full Name</label>
+<input id="name" type="text" placeholder="Enter your full name" required>
+
+<label>Email Address</label>
+<input id="email" type="email" placeholder="Enter your email" required>
+
+<label>University / College</label>
+<input id="school" type="text" placeholder="Your institution" required>
+
+<label>Course of Study</label>
+<input id="course" type="text" placeholder="Your course" required>
+
+<label>Create Password</label>
+<input id="password" type="password" placeholder="Create a password" required minlength="8">
+
+<button type="submit">Join Camplink</button>
+<p id="message" class="muted"></p>
+</form>
+</section>
+
+<section class="card" id="about">
+<h2>Why Camplink?</h2>
+<p>🎓 Connect with students from different institutions.</p>
+<p>💬 Share thoughts and campus experiences.</p>
+<p>🤝 Build meaningful friendships.</p>
+<p>📚 Exchange academic ideas.</p>
+<p>🌍 Discover opportunities beyond your campus.</p>
+</section>
+
+</div>
+
+<section class="card" id="community">
+<h2>Community Discussion</h2>
+<p class="muted">A preview of the Camplink community.</p>
+
+<textarea id="postText" placeholder="What would you like to share?"></textarea>
+<button onclick="addPost()">Share Post</button>
+
+<div id="feed">
+<div class="post">
+<strong>Camplink Community</strong>
+<p>Welcome to Camplink! A new space for students to connect and grow together.</p>
+<span class="muted">Community announcement</span>
+</div>
+</div>
+</section>
+
+<section class="card">
+<h2>Our Vision</h2>
+<p>To bring students together through a connected, inclusive and vibrant digital campus community.</p>
+</section>
+
+</main>
+
+<footer id="footer">
+© 2026 Camplink. Connect. Share. Belong.
+</footer>
 
 <script>
-    const registrationForm = document.querySelector("form");
+document.getElementById("joinForm").addEventListener("submit",function(e){
+e.preventDefault();
 
-    registrationForm.addEventListener("submit", function(event) {
-        event.preventDefault();
+const profile={
+name:document.getElementById("name").value,
+email:document.getElementById("email").value,
+school:document.getElementById("school").value,
+course:document.getElementById("course").value
+};
 
-        alert("Welcome to KampLink! Your registration form is working.");
-    });
+localStorage.setItem("camplinkProfile",JSON.stringify(profile));
+
+document.getElementById("message").textContent=
+"Welcome to Camplink, "+profile.name+"! Your demo profile has been created.";
+
+this.reset();
+});
+
+function addPost(){
+const input=document.getElementById("postText");
+const text=input.value.trim();
+
+if(!text)return;
+
+const post=document.createElement("div");
+post.className="post";
+
+const heading=document.createElement("strong");
+heading.textContent="Community Member";
+
+const content=document.createElement("p");
+content.textContent=text;
+
+const time=document.createElement("span");
+time.className="muted";
+time.textContent="Just now";
+
+post.append(heading,content,time);
+document.getElementById("feed").prepend(post);
+input.value="";
+}
 </script>
 
 </body>
