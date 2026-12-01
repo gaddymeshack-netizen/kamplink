@@ -1,0 +1,150 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KampLink | Campus Connections</title>
+
+    * KampLink Registration Form */
+
+.welcome form {
+    max-width: 420px;
+    margin: 25px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.welcome input {
+    padding: 14px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+}
+
+.welcome input:focus {
+    border-color: #168bd2;
+}
+
+.welcome form button {
+    padding: 14px;
+    background: #168bd2;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.welcome form button:hover {
+    background: #0871b5;
+}
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f0f4f8;
+            color: #172554;
+        }
+
+        header {
+            background: #14213d;
+            color: white;
+            padding: 22px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 32px;
+        }
+
+        header p {
+            color: #bae6fd;
+        }
+
+        main {
+            max-width: 750px;
+            margin: 50px auto;
+            padding: 25px;
+            text-align: center;
+        }
+
+        .welcome {
+            background: white;
+            padding: 40px 20px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+        }
+
+        button {
+            background: #2563eb;
+            color: white;
+            border: none;
+            padding: 14px 28px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background: #1d4ed8;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+    
+    <h1>KampLink</h1>
+    <p>Your campus. Your people. Your network.</p>
+</header>
+
+    <main>
+        <section class="welcome">
+            <h2>Connect beyond the classroom.</h2>
+
+            <p>
+                Meet students, share ideas and discover
+                what's happening on campus.
+            </p>
+
+            <button>Join KampLink</button>
+        </section>
+
+
+<section class="welcome">
+    <h2>Join the KampLink Community</h2>
+    <p>Create your student account and connect with others.</p>
+
+    <form>
+        <input type="text" placeholder="Full Name" required>
+        <input type="text" placeholder="University" required>
+        <input type="text" placeholder="Course" required>
+        <input type="email" placeholder="Email Address" required>
+        <input type="password" placeholder="Create Password" required>
+
+        <button type="submit">Create Account</button>
+    </form>
+</section>
+
+/
+
+    </main>
+
+
+<script>
+    const registrationForm = document.querySelector("form");
+
+    registrationForm.addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        alert("Welcome to KampLink! Your registration form is working.");
+    });
+</script>
+
+</body>
+</html>
